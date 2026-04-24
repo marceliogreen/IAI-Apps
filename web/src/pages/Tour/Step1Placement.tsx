@@ -60,6 +60,20 @@ export function Step1Placement({ placement, onPlacementSelect, onReadyChange }: 
             transition={{ duration: 0.3, ease: "easeOut" }}
           />
         ) : null}
+
+        <div className="mt-3 flex justify-end">
+          <button
+            type="button"
+            onClick={() => {
+              onPlacementSelect(placement);
+              setSelected(true);
+              onReadyChange(true);
+            }}
+            className="rounded-lg border border-line px-3 py-2 text-sm text-slate hover:bg-ivory"
+          >
+            Use current placement
+          </button>
+        </div>
       </div>
     </motion.section>
   );

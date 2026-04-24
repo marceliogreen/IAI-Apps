@@ -26,27 +26,15 @@ const fallbackEvaluation: EvaluateResponse = {
 
 export function TourShell({ backendAvailable }: TourShellProps) {
   const navigate = useNavigate();
-  const {
-    tourStep,
-    tourPlacement,
-    advanceTour,
-    restartTour,
-    setTourPlacement,
-    nominalEvaluation,
-    attackEvaluation,
-    setNominalEvaluation,
-    setAttackEvaluation,
-  } = useAppStore((state) => ({
-    tourStep: state.tourStep,
-    tourPlacement: state.tourPlacement,
-    advanceTour: state.advanceTour,
-    restartTour: state.restartTour,
-    setTourPlacement: state.setTourPlacement,
-    nominalEvaluation: state.nominalEvaluation,
-    attackEvaluation: state.attackEvaluation,
-    setNominalEvaluation: state.setNominalEvaluation,
-    setAttackEvaluation: state.setAttackEvaluation,
-  }));
+  const tourStep = useAppStore((state) => state.tourStep);
+  const tourPlacement = useAppStore((state) => state.tourPlacement);
+  const advanceTour = useAppStore((state) => state.advanceTour);
+  const restartTour = useAppStore((state) => state.restartTour);
+  const setTourPlacement = useAppStore((state) => state.setTourPlacement);
+  const nominalEvaluation = useAppStore((state) => state.nominalEvaluation);
+  const attackEvaluation = useAppStore((state) => state.attackEvaluation);
+  const setNominalEvaluation = useAppStore((state) => state.setNominalEvaluation);
+  const setAttackEvaluation = useAppStore((state) => state.setAttackEvaluation);
 
   const [ready, setReady] = useState(false);
 

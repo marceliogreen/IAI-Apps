@@ -2,6 +2,12 @@
 
 This folder contains the fastest way to run the project for quick demos and smoke testing.
 
+For the full web experience with automated checks, use the user-facing launcher from repo root:
+
+```bash
+./user_demo.sh up --open
+```
+
 ## Best options for a quick check
 
 ### 1. Offline Python demo
@@ -20,7 +26,7 @@ Use `demo/run_demo.sh` for the full CLI demo, or `demo/run_streamlit.sh` for the
 From the repository root:
 
 ```bash
-docker compose up
+./user_demo.sh up --open
 ```
 
 Then open:
