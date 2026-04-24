@@ -31,10 +31,6 @@ export function FreePlay() {
   const [attackVisualLoading, setAttackVisualLoading] = useState(false);
 
   useEffect(() => {
-    setDraftPerturbation(perturbation);
-  }, [perturbation]);
-
-  useEffect(() => {
     const handle = window.setTimeout(() => {
       setPerturbation(draftPerturbation);
     }, 300);
@@ -60,7 +56,7 @@ export function FreePlay() {
     <main className="min-h-screen bg-ivory px-4 py-5 md:px-8">
       <header className="mx-auto mb-4 flex w-full max-w-[1400px] items-end justify-between border-b border-line pb-4">
         <div>
-          <h1 className="font-serif text-4xl text-ink">AdvWireless Studio</h1>
+          <h1 className="font-serif text-4xl text-ink">Adversial Agentic Wireless Exploration</h1>
           <p className="font-sans text-sm text-stone">Free Play Mode</p>
         </div>
         {tourCompleted ? (
@@ -90,6 +86,7 @@ export function FreePlay() {
             onSelect={(scenario) => {
               setPlacement(scenario.placement);
               setPerturbation(scenario.perturbation);
+              setDraftPerturbation(scenario.perturbation);
               setMode("explore");
             }}
           />

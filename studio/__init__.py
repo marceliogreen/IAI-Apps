@@ -1,2 +1,1 @@
-"""AdvWireless Studio package."""
-"""AdvWireless Studio package."""
+"""Adversial Agentic Wireless Exploration package."""

@@ -1,1 +1,1 @@
-"""AdvWireless API package."""
+"""Adversial Agentic Wireless Exploration API package."""

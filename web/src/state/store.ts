@@ -100,7 +100,7 @@ export const useAppStore = create<AppState>()(
       resetNominal: () => set({ perturbation: nominalPerturbation, mode: "explore" }),
     }),
     {
-      name: "advwireless-store",
+      name: "adversial-agentic-wireless-exploration-store",
       partialize: (state) => ({ tourCompleted: state.tourCompleted }),
     },
   ),

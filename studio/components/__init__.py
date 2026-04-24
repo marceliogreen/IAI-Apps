@@ -1,1 +1,1 @@
-"""Reusable Streamlit components for AdvWireless Studio."""
+"""Reusable Streamlit components for Adversial Agentic Wireless Exploration."""

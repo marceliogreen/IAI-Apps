@@ -40,8 +40,7 @@ export function Step3Attack({ placement, nominal, backendAvailable, onComplete, 
   useEffect(() => {
     onReadyChange(false);
     resetNarration();
-    setLiveGrid(nominal.snr_grid);
-  }, [nominal.snr_grid, onReadyChange, resetNarration]);
+  }, [onReadyChange, resetNarration]);
 
   const launchAttack = () => {
     if (stream.isRunning || launched) {

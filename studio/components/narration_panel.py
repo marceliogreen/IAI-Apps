@@ -47,8 +47,7 @@ def render_narration_panel() -> None:
         st.download_button(
             "Export narration",
             data=export_text.encode("utf-8"),
-            file_name="advwireless_narration.txt",
+            file_name="adversial_agentic_wireless_exploration_narration.txt",
             mime="text/plain",
             use_container_width=True,
         )
-

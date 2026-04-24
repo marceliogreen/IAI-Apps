@@ -10,7 +10,7 @@ class Settings:
     port: int
     cors_origins: List[str]
     api_prefix: str = "/api"
-    backend_name: str = "wireless-adv-stress-test"
+    backend_name: str = "adversial-agentic-wireless-exploration"
     version: str = "0.1.0"
 
 

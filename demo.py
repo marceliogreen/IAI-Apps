@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rapid, offline-safe classroom demo for adversarial antenna placement.
+"""Rapid, offline-safe local demo for adversarial antenna placement.
 
 Run:
   python demo.py
@@ -58,7 +58,7 @@ def ensure_dirs() -> None:
 
 def banner() -> None:
     print("=" * 74)
-    print(" Agentic Wireless Stress Test Demo ")
+    print(" Adversial Agentic Wireless Exploration Demo ")
     print(" Story: center heuristic vs robust placement under worst-case attack")
     print(" Runtime target: <60s | Offline-safe | Fallback-first")
     print("=" * 74)
@@ -441,7 +441,7 @@ def render(cfg: DemoConfig, data: Dict[str, np.ndarray]) -> Tuple[Dict[str, floa
 
 
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Rapid offline-safe classroom demo")
+    p = argparse.ArgumentParser(description="Rapid offline-safe local demo")
     p.add_argument("--fast", action="store_true", help="Load cached results for ~10s worst-case backup run")
     return p.parse_args()
 

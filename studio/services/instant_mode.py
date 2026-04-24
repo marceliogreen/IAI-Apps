@@ -92,7 +92,7 @@ def _format_table(rows: Sequence[Dict[str, Any]]) -> str:
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Inspect AdvWireless Studio cache")
+    parser = argparse.ArgumentParser(description="Inspect Adversial Agentic Wireless Exploration cache")
     parser.add_argument("--list", action="store_true", help="print all cached scenarios")
     args = parser.parse_args(argv)
 

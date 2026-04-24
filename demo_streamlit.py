@@ -10,7 +10,7 @@ import numpy as np
 from demo import DemoConfig, compute_or_fallback, ensure_dirs, metrics
 
 
-st.set_page_config(page_title="Agentic Wireless Demo", layout="wide")
+st.set_page_config(page_title="Adversial Agentic Wireless Exploration", layout="wide")
 
 
 def build_figure(cfg: DemoConfig, center_snr: np.ndarray, agentic_snr: np.ndarray):
@@ -71,7 +71,7 @@ def run_demo(fast: bool, seed: int, grid_w: int, grid_h: int, n_init: int, bo_it
 def main() -> None:
     ensure_dirs()
 
-    st.markdown("## Agentic Wireless Stress Test")
+    st.markdown("## Adversial Agentic Wireless Exploration")
     st.caption("Center heuristic vs robust placement under worst-case adversarial conditions")
 
     with st.sidebar:

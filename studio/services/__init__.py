@@ -1,2 +1,1 @@
-"""Service helpers for AdvWireless Studio."""
-
+"""Service helpers for Adversial Agentic Wireless Exploration."""

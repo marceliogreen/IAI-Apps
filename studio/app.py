@@ -257,7 +257,7 @@ def _topbar() -> None:
     st.markdown(
         """
         <div class="studio-topbar">
-          <h1>AdvWireless Studio</h1>
+          <h1>Adversial Agentic Wireless Exploration</h1>
           <p class="studio-subtitle">Interactive SNR adversarial workbench</p>
         </div>
         """,
@@ -593,7 +593,7 @@ def placeholder(mode: str) -> None:
 
 def main() -> None:
     state.initialize()
-    st.set_page_config(page_title="AdvWireless Studio", page_icon="📡", layout="wide")
+    st.set_page_config(page_title="Adversial Agentic Wireless Exploration", page_icon="📡", layout="wide")
     inject_css(st)
     _topbar()
 

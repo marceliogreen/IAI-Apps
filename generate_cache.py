@@ -357,7 +357,7 @@ def generate(force: bool = False) -> None:
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Generate AdvWireless Studio cache")
+    parser = argparse.ArgumentParser(description="Generate Adversial Agentic Wireless Exploration cache")
     parser.add_argument("--force", action="store_true", help="regenerate all cached scenarios")
     args = parser.parse_args(argv)
     generate(force=bool(args.force))

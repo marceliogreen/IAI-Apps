@@ -13,7 +13,7 @@ from api.services import runner
 from api.websockets.progress import router as ws_router
 
 
-app = FastAPI(title="AdvWireless API", version=settings.version)
+app = FastAPI(title="Adversial Agentic Wireless Exploration API", version=settings.version)
 
 app.add_middleware(
     CORSMiddleware,
@@ -34,5 +34,5 @@ app.include_router(ws_router)
 @app.on_event("startup")
 def on_startup() -> None:
     count = runner.cached_scenario_count()
-    print(f"AdvWireless API ready on :{settings.port}")
+    print(f"Adversial Agentic Wireless Exploration API ready on :{settings.port}")
     print(f"Cached scenarios found: {count}")
