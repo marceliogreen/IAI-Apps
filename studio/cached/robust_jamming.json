@@ -1,0 +1,27 @@
+{
+  "P_out": 0.41,
+  "SNR_5": -1.4648585836106915,
+  "description": "Robust placement under jamming",
+  "environment_kind": "jamming",
+  "fragility_delta": 0.41,
+  "generation_method": "adversarial",
+  "grid_shape": [
+    20,
+    20
+  ],
+  "placement": {
+    "height": 18.0,
+    "lat": 9.019024292655812,
+    "lon": 9.723332304070555
+  },
+  "placement_label": "robust",
+  "scenario_name": "robust_jamming",
+  "tau_99": 10.632098901222935,
+  "timestamp": "2026-04-23T21:41:10+00:00",
+  "xi": {
+    "interference_power": 35.0,
+    "interferers": 5,
+    "kp_index": 0.0,
+    "occlusion_density": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "P_out": 0.38,
+  "SNR_5": 1.2198974911820006,
+  "description": "Corner placement under nominal conditions",
+  "environment_kind": "nominal",
+  "fragility_delta": 0.0,
+  "generation_method": "nominal",
+  "grid_shape": [
+    20,
+    20
+  ],
+  "placement": {
+    "height": 18.0,
+    "lat": 2.0,
+    "lon": 2.0
+  },
+  "placement_label": "corner",
+  "scenario_name": "corner_nominal",
+  "tau_99": 23.82169066378079,
+  "timestamp": "2026-04-23T21:41:10+00:00",
+  "xi": {
+    "interference_power": 0.0,
+    "interferers": 0,
+    "kp_index": 0.0,
+    "occlusion_density": 0.0
+  }
+}

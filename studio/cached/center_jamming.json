@@ -1,0 +1,27 @@
+{
+  "P_out": 0.4225,
+  "SNR_5": -0.6796440483535418,
+  "description": "Center placement under jamming",
+  "environment_kind": "jamming",
+  "fragility_delta": 0.4225,
+  "generation_method": "adversarial",
+  "grid_shape": [
+    20,
+    20
+  ],
+  "placement": {
+    "height": 18.0,
+    "lat": 9.5,
+    "lon": 9.5
+  },
+  "placement_label": "center",
+  "scenario_name": "center_jamming",
+  "tau_99": 10.620348890448176,
+  "timestamp": "2026-04-23T21:41:10+00:00",
+  "xi": {
+    "interference_power": 35.0,
+    "interferers": 5,
+    "kp_index": 0.0,
+    "occlusion_density": 0.0
+  }
+}

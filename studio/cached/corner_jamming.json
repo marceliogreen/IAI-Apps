@@ -1,0 +1,27 @@
+{
+  "P_out": 0.7125,
+  "SNR_5": -10.586582253197204,
+  "description": "Corner placement under jamming",
+  "environment_kind": "jamming",
+  "fragility_delta": 0.3325,
+  "generation_method": "adversarial",
+  "grid_shape": [
+    20,
+    20
+  ],
+  "placement": {
+    "height": 18.0,
+    "lat": 2.0,
+    "lon": 2.0
+  },
+  "placement_label": "corner",
+  "scenario_name": "corner_jamming",
+  "tau_99": 22.39641494633015,
+  "timestamp": "2026-04-23T21:41:10+00:00",
+  "xi": {
+    "interference_power": 35.0,
+    "interferers": 5,
+    "kp_index": 0.0,
+    "occlusion_density": 0.0
+  }
+}

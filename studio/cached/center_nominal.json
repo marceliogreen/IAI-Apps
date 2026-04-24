@@ -1,0 +1,27 @@
+{
+  "P_out": 0.0,
+  "SNR_5": 7.055260034304912,
+  "description": "Center placement under nominal conditions",
+  "environment_kind": "nominal",
+  "fragility_delta": 0.0,
+  "generation_method": "nominal",
+  "grid_shape": [
+    20,
+    20
+  ],
+  "placement": {
+    "height": 18.0,
+    "lat": 9.5,
+    "lon": 9.5
+  },
+  "placement_label": "center",
+  "scenario_name": "center_nominal",
+  "tau_99": 19.752548169473243,
+  "timestamp": "2026-04-23T21:41:10+00:00",
+  "xi": {
+    "interference_power": 0.0,
+    "interferers": 0,
+    "kp_index": 0.0,
+    "occlusion_density": 0.0
+  }
+}
