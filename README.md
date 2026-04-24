@@ -7,7 +7,7 @@ It is designed to work in two settings:
 - **Classroom mode**: a clean, reliable path for demos and instruction.
 - **Public mode**: a polished interactive app suitable for technical showcases.
 
-![Free Play Mode screenshot](web/screenshots/freeplay-fresh.png)
+<img width="2352" height="1532" alt="image" src="https://github.com/user-attachments/assets/2d050864-8de7-4dcf-8468-157ad1517074" />
 
 ## Why This Is Interesting
 
