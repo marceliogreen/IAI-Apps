@@ -1,14 +1,45 @@
+# Virtual Environments
 .venv/
+venv/
+env/
+ENV/
+
+# Node.js
 node_modules/
 dist/
+build/
+*.tsbuildinfo
 
+# Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+.eggs/
+*.egg
 
+# IDE & Editor
+.idea/
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Testing & Quality
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+htmlcov/
+.coverage
+
+# Streamlit
 .streamlit/
 
+# Project-specific
 demo/output/
+*.log
+.cache/
